@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة fastparquet للغة APL
 
 قراءة وكتابة Parquet بسرعة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastparquet`.
